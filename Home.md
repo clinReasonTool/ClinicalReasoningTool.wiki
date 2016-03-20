@@ -1,6 +1,6 @@
 Welcome to the ClinicalReasoningTool wiki!
 
 Overview:
-* JavaScript
+* [JavaScript](JavaScript)
 * Java Beans
 
