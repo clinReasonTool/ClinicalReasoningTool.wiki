@@ -1,1 +1,2 @@
-todo image upload
+The following image shows the process of submitting a diagnosis by the learner. Depending on the score and where in the scenario the submission was made, the learner has several options to proceed.
+![](https://github.com/clinReasonTool/ClinicalReasoningTool/blob/master/ClinReasonTool/src/documentation/submitDDX.png)
