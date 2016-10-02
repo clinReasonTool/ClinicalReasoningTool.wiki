@@ -10,3 +10,5 @@ All elements can be connected to visualize relations; connections can be paramet
 You can edit or delete all components of you map anytime. All [[actions| Actions]] of the learner are recorded and [[scored|Scoring]].
 
 The learner can view different modes of [[feedback|feedback]]. 
+
+This image shows an overview of the [[main classes|Class diagram]].
