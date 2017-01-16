@@ -27,3 +27,9 @@ The following query parameter are posted from the VP system to the tool, which i
 * system_id = 1..x (a unique identifier of the VP system)
 * userid_ext (a unique anonymized identifier of the learner)
 * chart_size= LG | SM (size of the charts to display)
+
+### 4) Search functionality
+* search (Searchterm) 
+* secret (sharedSeceret between VP system and tool)
+* userid_ext (a unique anonymized identifier of the learner)
+* locale = en / de (language of search)
