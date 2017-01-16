@@ -11,3 +11,4 @@ The following query parameter are posted from the VP system to the tool, which i
 * uid (a uinique identifier of the VP / session currently opened)
 * ts (timestamp to avoid any caching issues)
 
+An example is available at [http://crt.casus.net](http://crt.casus.net) (Democourse)
