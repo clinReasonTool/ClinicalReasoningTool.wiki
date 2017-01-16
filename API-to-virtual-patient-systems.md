@@ -22,7 +22,7 @@ The following query parameter are posted from the VP system to the tool, which i
 * crcase_id (a unique identifier of the VP/case id)
 * chart_size= LG | SM (size of the charts to display)
 
-### 2) Display of the overall session results
+### 3) Display of the overall session results
 * locale = en/de (locale of navigation elements, depends on browser locale)
 * system_id = 1..x (a unique identifier of the VP system)
 * userid_ext (a unique anonymized identifier of the learner)
