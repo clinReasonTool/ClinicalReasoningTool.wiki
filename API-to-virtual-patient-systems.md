@@ -9,7 +9,7 @@ The following query parameter are posted from the VP system to the tool, which i
 * script_locale = en/de (locale of script elements, depends on language of VP)
 * stage = 1..x (where e.g. on which card) in the VP is the learner currently
 * userid_ext (a unique anonymized identifier of the learner)
-* uid (a uinique identifier of the VP / session currently opened)
+* uid (a unique identifier of the VP / session currently opened)
 * ts (timestamp to avoid any caching issues)
 
 An example is available at [http://crt.casus.net](http://crt.casus.net) (Democourse)
@@ -19,5 +19,11 @@ The following query parameter are posted from the VP system to the tool, which i
 * locale = en/de (locale of navigation elements, depends on browser locale)
 * system_id = 1..x (a unique identifier of the VP system)
 * userid_ext (a unique anonymized identifier of the learner)
-* crcase_id (a unique identifier of the VP/case id 
+* crcase_id (a unique identifier of the VP/case id)
+* chart_size= LG | SM (size of the charts to display)
+
+### 2) Display of the overall session results
+* locale = en/de (locale of navigation elements, depends on browser locale)
+* system_id = 1..x (a unique identifier of the VP system)
+* userid_ext (a unique anonymized identifier of the learner)
 * chart_size= LG | SM (size of the charts to display)
