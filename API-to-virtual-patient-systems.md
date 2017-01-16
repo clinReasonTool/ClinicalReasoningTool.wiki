@@ -9,5 +9,6 @@ The following parameter are posted from the VP system to the tool, which is open
 * locale = en/de (locale of navigation elements, depends on browser locale)
 * script_locale = en/de (locale of script elements, depends on language of VP)
 * stage = 1..x (where e.g. on which card) in the VP is the learner currently
-* userid_ext = ??? (a unique anonymized identifier of the learner)
-* uid = ??? (a uinique identifier of the VP / session currently opened)
+* userid_ext (a unique anonymized identifier of the learner)
+* uid (a uinique identifier of the VP / session currently opened)
+* ts (timestamp to avoid any caching issues)
