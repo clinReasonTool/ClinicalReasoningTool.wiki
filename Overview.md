@@ -10,4 +10,4 @@ All [[actions| Actions]] of the learner are recorded and [[scored|Scoring]].
 different modes of [[feedback|feedback]] are available. 
 
 This image shows an overview of the [[main classes|Class diagram]].
-![](https://github.com/clinReasonTool/ClinicalReasoningTool/blob/master/ClinReasonTool/src/documentation/screenshot.png)
+![](https://github.com/clinReasonTool/ClinicalReasoningTool/blob/master/ClinReasonTool/src/documentation/screenshot.png )
