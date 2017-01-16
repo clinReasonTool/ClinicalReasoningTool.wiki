@@ -4,7 +4,7 @@ In four categories (findings, differentials, investigations, therapies) the lear
 Any time the learner can submit a diagnosis/diagnoses as their final decision and at a certain stage in the scenario the learner need to make this decision in order to proceed with the scenario. 
 [[Flowchart about final diagnosis process|finalddxprocess]]
 
-All elements can be connected to visualize relations; connections can be parameterized.  
+All elements can be connected to visualize relations and these connections can be parameterized.  
 
 
 You can edit or delete all components of you map anytime. All [[actions| Actions]] of the learner are recorded and [[scored|Scoring]].
