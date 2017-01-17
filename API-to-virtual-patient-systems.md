@@ -1,5 +1,7 @@
 Communication between a VP system and the clinical reasoning tool are required for:
-the initialization and update during the VP session and the display of session or overall results.
+1. the initialization and update during the VP session
+2. the display of session or overall results
+3. search functionality (optional).
 An exemplary implementation between a VP system (CASUS) and the tool has been implemented as follows:
 
 ### 1) Initialization and update during the VP session
