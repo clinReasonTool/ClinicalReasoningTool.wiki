@@ -10,13 +10,13 @@ An exemplary implementation between a VP system (CASUS) and the tool has been im
 
 ### 1) Initialization and update during the VP session
 The following query parameter are posted from the VP system to the tool, which is opened in an iframe:
-* locale = en/de (locale of navigation elements, depends on browser locale)
+* locale = en/de (locale of navigation elements, default: browser locale)
 * system_id = 1..x (a unique identifier of the VP system)
-* script_locale = en/de (locale of script elements, depends on language of VP)
-* vp_id (unique identifier of the opened VP)
-* stage = 1..x (where e.g. on which card) in the VP is the learner currently
+* script_locale = en/de (locale of script elements, depends on language of VP, default: browser locale)
+* vp_id (unique identifier of the opened VP, required)
+* stage = 1..x (where e.g. on which card in the VP is the learner)
 * userid_ext (a unique anonymized identifier of the learner)
-* uid (a unique identifier of the VP / session currently opened)
+* uid (a unique identifier of the current session, optional, required if multiple sessions for one learner and one VP are allowed)
 * ts (timestamp to avoid any caching issues)
 
 An example is available at [http://crt.casus.net](http://crt.casus.net) (Democourse)
