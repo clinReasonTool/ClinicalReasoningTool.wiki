@@ -11,3 +11,4 @@ different modes of [[feedback|feedback]] are available.
 
 This image shows an overview of the [[main classes|Class diagram]].
 ![](https://github.com/clinReasonTool/ClinicalReasoningTool/blob/master/ClinReasonTool/src/documentation/screenshot.png )
+Screenshot of the tool
