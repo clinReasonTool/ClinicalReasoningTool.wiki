@@ -18,6 +18,8 @@ The following query parameter are posted from the VP system to the tool, which i
 * userid_ext (a unique anonymized identifier of the learner)
 * uid (a unique identifier of the current session, optional, required if multiple sessions for one learner and one VP are allowed)
 * ts (timestamp to avoid any caching issues)
+* expfbmode = 0 | 1 | 2 (optional, display of expert feedback, 0 = default, always available, 1 = only available in the end, 2 = never available)
+* peerfbmode = 0 | 1 | 2 (optional, display of expert feedback, 0 = default, always available, 1 = only available in the end, 2 = never available)
 
 An example is available at [http://crt.casus.net](http://crt.casus.net) (Democourse)
 
