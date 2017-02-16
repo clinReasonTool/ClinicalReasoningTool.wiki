@@ -2,7 +2,7 @@ Communication between a VP system and the clinical reasoning tool are required f
 
 1. the initialization and update during the VP session
 
-2. the display of session or overall results
+2. the display of session results or overall results (optional)
 
 3. search functionality (optional).
 
