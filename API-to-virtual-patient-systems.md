@@ -49,3 +49,15 @@ searches in all elements of the expert maps and the maps of the learner (if a us
 * secret (sharedSeceret between VP system and tool)
 * userid_ext (a unique anonymized identifier of the learner)
 * locale = en / de (language of search)
+
+
+The tool returns an xml with the search results: 
+<response>
+	<error></error>
+	<f:view contentType="text/xml">
+		<ui:repeat value="#{searchctr.searchResults}" var="srch" varStatus="status">
+		<id value="#{srch.truncVpId}">#{srch.truncVpId}</id> <!-- #{srch.truncVpId}</id_#{srch.truncVpId}>-->
+		
+	 </ui:repeat>		</f:view>
+	
+</response>
