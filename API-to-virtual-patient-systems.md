@@ -2,9 +2,11 @@ Communication between a VP system and the clinical reasoning tool are required f
 
 1. the initialization and update during the VP session
 
-2. the display of session results or overall results (optional)
+2. the display of overall results (optional) 
 
-3. search functionality (optional).
+3. display of session results (optional)
+
+4. search functionality (optional)
 
 An exemplary implementation between a VP system (CASUS) and the tool has been implemented as follows:
 
@@ -29,7 +31,7 @@ e.g. "p0s1" means that the VP system should not allow the learner to move on to 
 
 An example is available at [http://crt.casus.net](http://crt.casus.net) (Democourse)
 
-### 2) Display of session results (at the end of a VP session)
+### 2) Display of session results at the end of a VP session (optional)
 The following query parameter are posted from the VP system to the tool, which is opened in an iframe:
 * locale = en/de (locale of navigation elements, depends on browser locale)
 * system_id = 1..x (a unique identifier of the VP system)
@@ -37,7 +39,7 @@ The following query parameter are posted from the VP system to the tool, which i
 * crcase_id (a unique identifier of the VP/case id)
 * chart_size= LG | SM (size of the charts to display)
 
-### 3) Display of the overall session results
+### 3) Display of the overall session results (optional)
 * locale = en/de (locale of navigation elements, depends on browser locale)
 * system_id = 1..x (a unique identifier of the VP system)
 * userid_ext (a unique anonymized identifier of the learner)
