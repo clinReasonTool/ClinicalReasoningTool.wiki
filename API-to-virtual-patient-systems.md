@@ -52,7 +52,11 @@ searches in all elements of the expert maps and the maps of the learner (if a us
 
 
 The tool returns a basic xml with the search results: 
+
 `<response>
+
 	<error> Description of an error, if applicable</error>
+
 	<id value="vp_id">vp_id</id>
+
 </response>`
