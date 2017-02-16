@@ -38,6 +38,7 @@ The following query parameter are posted from the VP system to the tool, which i
 * chart_size= LG | SM (size of the charts to display)
 
 ### 4) Search functionality (optional)
+searches in all elements of the expert maps and the maps of the learner (if a userid_ext is included) 
 * search (Searchterm) 
 * secret (sharedSeceret between VP system and tool)
 * userid_ext (a unique anonymized identifier of the learner)
