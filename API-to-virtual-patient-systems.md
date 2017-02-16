@@ -22,7 +22,7 @@ The following query parameter are posted from the VP system to the tool, which i
 * peerfbmode = 0 | 1 | 2 (optional, display of peer feedback, 0 = default, always available, 1 = only available in the end, 2 = never available)
 
 HTML5 messaging is used for the communication concerning the final diagnosis submission process (optional):
-* On each stage the tool sends an HTML5 message to a VP system: 
+On each stage the tool can send an HTML5 message to a VP system: 
 * p (0|1): proceeding with the scenario allowed (1) or prohibited (0) (e.g. "p0")
 * s (0|1): scaffolding shall be displayed (1) or not (0)
 e.g. "p0s1" means that the VP system should not allow the learner to move on to the next stage of the scenario and a scaffolding dialog shall be displayed (e.g. that the learner needs to submit a final diagnosis before he can move on).
