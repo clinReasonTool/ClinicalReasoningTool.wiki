@@ -10,6 +10,7 @@ All [[actions| Actions]] of the learner are recorded and [[scored|Scoring]].
 different modes of [[feedback|feedback]] are available. 
 
 This image shows an overview of the [[main classes|Class diagram]] and an explanation of the database tables can be found [[Database table descriptions|here]]
+
 ![](https://github.com/clinReasonTool/ClinicalReasoningTool/blob/master/ClinReasonTool/src/documentation/screenshot.png )
 
 Screenshot of the tool
